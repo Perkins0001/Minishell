@@ -33,8 +33,8 @@ A lightweight Unix command-line interpreter implemented in C. This project provi
 Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd <repository-folder>
+git clone https://github.com/Perkins0001/Minishell/
+cd Minishell
 ```
 
 Compile the project:
